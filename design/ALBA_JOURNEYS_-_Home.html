@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-high": "#e4e9e6", "on-surface": "#171d1b", "primary-fixed": "#b6eede", "on-tertiary-container": "#f89c7a", "surface": "#f5fbf7", "on-primary-fixed-variant": "#184f44", "on-primary-container": "#88beb0", "outline": "#707976", "surface-container-lowest": "#ffffff", "secondary-fixed": "#e4e2dd", "surface-container-low": "#eff5f1", "tertiary-fixed-dim": "#ffb59b", "inverse-surface": "#2c3230", "on-primary": "#ffffff", "secondary": "#5f5f5a", "tertiary": "#561c04", "outline-variant": "#bfc9c4", "inverse-primary": "#9bd1c3", "surface-tint": "#33675c", "on-error-container": "#93000a", "on-tertiary-fixed": "#380d00", "primary-fixed-dim": "#9bd1c3", "on-background": "#171d1b", "secondary-fixed-dim": "#c8c6c1", "secondary-container": "#e1e0da", "on-secondary-container": "#63635e", "tertiary-container": "#733218", "on-tertiary": "#ffffff", "surface-container-highest": "#dee4e0", "on-secondary": "#ffffff", "primary": "#00362d", "surface-bright": "#f5fbf7", "on-secondary-fixed": "#1b1c18", "error": "#ba1a1a", "tertiary-fixed": "#ffdbcf", "on-surface-variant": "#404946", "primary-container": "#164e43", "on-tertiary-fixed-variant": "#753319", "inverse-on-surface": "#ecf2ef", "surface-container": "#e9efec", "on-error": "#ffffff", "surface-dim": "d5dbd8", "background": "#f5fbf7", "on-secondary-fixed-variant": "#474743", "error-container": "#ffdad6", "surface-variant": "#dee4e0", "on-primary-fixed": "#00201a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "margin": "1.5rem", "space-2xl": "4rem", "margin-lg": "5rem", "space-xs": "0.25rem", "margin-md": "3rem", "space-md": "1rem", "space-lg": "1.5rem", "gutter": "1.5rem", "space-xl": "2.5rem", "gutter-sm": "1rem", "gutter-lg": "2rem" }, "fontFamily": { "label-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "display-lg-mobile": ["Playfair Display"], "headline-md": ["Playfair Display"], "display-lg": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "headline-lg": ["Playfair Display"], "headline-xl-mobile": ["Playfair Display"], "body-xl": ["Plus Jakarta Sans"], "headline-xl": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"] }, "fontSize": { "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }], "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-xl": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "700" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(22,78,67,0.04)]"><div class="h-20 max-w-[1320px] mx-auto px-margin lg:px-gutter-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary-container"><span class="material-symbols-outlined text-[22px]">sailing</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary-container tracking-tight font-semibold leading-none">ALBA JOURNEYS</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary mt-1">Riviera Boutique Travel</span></div></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary-container font-semibold"><a aria-current="page" class="transition-colors py-2 text-primary-container font-semibold" data-path="home" href="#">Home</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="vehicle" href="#">Vehicle</a><div class="relative group flex items-center"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-2 flex items-center gap-space-xs" data-path="package" href="#">Package<span class="font-label-sm text-[10px] bg-tertiary-container/10 text-on-tertiary-container px-2 py-0.5 rounded-full uppercase tracking-wider font-bold">Bundles</span></a></div><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-2" data-path="contact-us" href="#">Contact Us</a></nav><div class="flex items-center gap-space-md"><div class="hidden 2xl:flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-primary-container">support_agent</span><span class="font-label-md text-label-md font-medium text-on-surface">+355 69 000 0000</span></div><div class="hidden lg:flex items-center gap-1 bg-surface-container-low px-3 py-1.5 rounded-full text-on-surface-variant"><span class="material-symbols-outlined text-[16px]">language</span><span class="font-label-md text-label-md uppercase font-semibold text-on-surface">EN / € EUR</span></div><a class="inline-flex items-center gap-space-xs bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg px-space-lg py-2.5 rounded-full shadow-[0_2px_4px_rgba(22,78,67,0.02)] transition-all hover:scale-[1.02]" data-path="plan-your-trip" href="#"><span class="material-symbols-outlined text-[18px]">explore</span>Plan Your Trip</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- HERO SECTION WITH INTEGRATED SEARCH WIDGET -->
+<section class="relative w-full -mt-20 overflow-hidden bg-surface">
+<!-- Hero Photography Layer -->
+<div class="relative w-full min-h-[720px] lg:min-h-[820px] flex items-center justify-center">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full transform scale-105 duration-1000 ease-out" data-alt="Cinematic aerial panoramic view of the Albanian Riviera coastline near Ksamil and Himare, crystalline turquoise Ionian Sea meeting pristine limestone cliffs, warm late-afternoon Mediterranean golden sunlight casting a subtle glow, secluded luxury catamaran anchored in an azure cove, architectural travel photography tone." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_5xvwtTyScwNaJI5fcu1fxz0e9sebdm-m4Ph5DSr1t1NtLkYx6hC7yAJKyFiGNICQSCgZU1Xg3w1N0pCiZXwIRE9ooDf5ul1EXWzAK-UaarVGDEDJ-PGV2_At6e5k9crs54TgA0rjhawsZbD-SYY3RjSIh92fytqf_pHoWhA_SQMSr_1oME2h_mALw-FjF_JseMSVl3LJegVaAk3DsD6BzwdAmjcLONvcVS9BhuI')"></div>
+<!-- Ambient Contrast Overlay Scrim -->
+<div class="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/45 to-surface"></div>
+<!-- Hero Typography & Discovery Ribbon -->
+<div class="relative z-10 w-full max-w-[1320px] mx-auto px-margin lg:px-gutter-lg pt-36 pb-28 flex flex-col items-center text-center">
+<!-- Overline Tag -->
+<div class="inline-flex items-center gap-space-xs bg-surface-container-lowest/20 backdrop-blur-md px-4 py-1.5 rounded-full text-primary-fixed mb-space-md shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">award_star</span>
+<span class="font-label-sm text-label-sm tracking-widest uppercase text-surface-bright">Bespoke Riviera Expeditions &amp; Fleets</span>
+</div>
+<!-- Headline -->
+<h1 class="font-display-lg text-display-lg text-surface-bright font-semibold max-w-4xl tracking-tight leading-none drop-shadow-md">
+          Your Journey. Your Way. <br class="hidden sm:inline"/>
+<span class="italic font-normal font-display-lg text-primary-fixed">Discover More.</span>
+</h1>
+<!-- Subheading -->
+<p class="font-body-xl text-body-xl text-surface-container-low max-w-2xl mt-space-md font-normal leading-relaxed drop-shadow-sm">
+          Curated boutique travel across Albania. Handpicked private cliffside villas, premium 4WD expedition fleets, and intimate group holiday departures.
+        </p>
+<!-- SEARCH & DISCOVERY CONSOLE -->
+<div class="w-full max-w-5xl mt-space-xl text-left">
+<!-- Segmented Tab Header -->
+<div class="inline-flex p-1.5 bg-surface-container-lowest/80 backdrop-blur-xl rounded-full shadow-lg mb-3">
+<button class="search-tab-btn flex items-center gap-space-xs px-5 py-2.5 rounded-full font-label-lg text-label-lg transition-all bg-primary-container text-on-primary shadow-sm" id="tab-btn-vehicle" onclick="switchHeroTab('vehicle')">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+              Vehicle Rental
+            </button>
+<button class="search-tab-btn flex items-center gap-space-xs px-5 py-2.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" id="tab-btn-package" onclick="switchHeroTab('package')">
+<span class="material-symbols-outlined text-[18px]">groups</span>
+              Group Holiday Packages
+              <span class="font-label-sm text-[10px] bg-tertiary-container/15 text-tertiary-container font-bold px-2 py-0.5 rounded-full uppercase ml-1">Live Seats</span>
+</button>
+<button class="search-tab-btn flex items-center gap-space-xs px-5 py-2.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" id="tab-btn-custom" onclick="switchHeroTab('custom')">
+<span class="material-symbols-outlined text-[18px]">edit_calendar</span>
+              Custom Trip Planner
+            </button>
+</div>
+<!-- Tab 1: Vehicle Rental Console -->
+<div class="tab-panel bg-surface-container-lowest rounded-2xl p-space-md lg:p-space-lg shadow-xl grid grid-cols-1 md:grid-cols-4 gap-space-md items-center" id="tab-panel-vehicle">
+<div class="flex flex-col bg-surface-container-low px-4 py-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Pickup &amp; Return Hub</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[20px] text-primary-container">location_on</span>
+<select class="bg-transparent font-label-lg text-label-lg text-on-surface font-semibold focus:outline-none w-full cursor-pointer">
+<option>Tirana Intl. Airport (TIA)</option>
+<option>Sarandë Ferry Terminal</option>
+<option>Vlorë Coastal Marina</option>
+<option>Tirana Downtown Lounge</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col bg-surface-container-low px-4 py-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Dates &amp; Duration</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[20px] text-primary-container">calendar_month</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Jun 14 — Jun 21 (7d)</span>
+</div>
+</div>
+<div class="flex flex-col bg-surface-container-low px-4 py-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Vehicle Category</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[20px] text-primary-container">directions_car</span>
+<select class="bg-transparent font-label-lg text-label-lg text-on-surface font-semibold focus:outline-none w-full cursor-pointer">
+<option>Premium 4WD (Toyota Prado)</option>
+<option>Coastal SUV (VW T-Roc)</option>
+<option>Executive (Mercedes E-Class)</option>
+<option>Chauffeur Sprinter Van</option>
+</select>
+</div>
+</div>
+<div>
+<button class="w-full h-14 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-space-xs transition-all shadow-md hover:scale-[1.02]">
+<span class="material-symbols-outlined text-[22px]">search</span>
+<span>Check Availability</span>
+</button>
+</div>
+</div>
+<!-- Tab 2: Group Holiday Packages Console (Hidden Initially) -->
+<div class="tab-panel hidden bg-surface-container-lowest rounded-2xl p-space-md lg:p-space-lg shadow-xl grid grid-cols-1 md:grid-cols-4 gap-space-md items-center" id="tab-panel-package">
+<div class="flex flex-col bg-surface-container-low px-4 py-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Riviera Route</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[20px] text-primary-container">map</span>
+<select class="bg-transparent font-label-lg text-label-lg text-on-surface font-semibold focus:outline-none w-full cursor-pointer">
+<option>South Ionian Odyssey (8 Days)</option>
+<option>Albanian Alps &amp; Valbona Trek (5 Days)</option>
+<option>Heritage &amp; Wine Cellars (6 Days)</option>
+<option>Boutique Coastal Hideaways (7 Days)</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col bg-surface-container-low px-4 py-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Travel Month</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[20px] text-primary-container">date_range</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">July / August 2025</span>
+</div>
+</div>
+<div class="flex flex-col bg-surface-container-low px-4 py-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Group Size</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[20px] text-primary-container">person_add</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">2 Guests (Small Group max 12)</span>
+</div>
+</div>
+<div>
+<button class="w-full h-14 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-space-xs transition-all shadow-md hover:scale-[1.02]">
+<span class="material-symbols-outlined text-[22px]">explore</span>
+<span>Find Guaranteed Tours</span>
+</button>
+</div>
+</div>
+<!-- Tab 3: Custom Trip Planner Console (Hidden Initially) -->
+<div class="tab-panel hidden bg-surface-container-lowest rounded-2xl p-space-md lg:p-space-lg shadow-xl grid grid-cols-1 md:grid-cols-4 gap-space-md items-center" id="tab-panel-custom">
+<div class="flex flex-col bg-surface-container-low px-4 py-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Travel Style</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[20px] text-primary-container">hotel_class</span>
+<select class="bg-transparent font-label-lg text-label-lg text-on-surface font-semibold focus:outline-none w-full cursor-pointer">
+<option>Private Coastal Villas + Yacht</option>
+<option>Self-Drive 4x4 Mountain Escape</option>
+<option>Gourmet &amp; Wine Immersion</option>
+<option>Romantic Riviera Honeymoon</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col bg-surface-container-low px-4 py-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Target Budget</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[20px] text-primary-container">payments</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">€2,500 - €5,000 / couple</span>
+</div>
+</div>
+<div class="flex flex-col bg-surface-container-low px-4 py-3 rounded-xl hover:bg-surface-container transition-colors cursor-pointer">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Concierge Turnaround</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[20px] text-primary-container">schedule</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Dossier in &lt; 24 Hours</span>
+</div>
+</div>
+<div>
+<button class="w-full h-14 bg-tertiary-container hover:bg-tertiary text-on-tertiary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-space-xs transition-all shadow-md hover:scale-[1.02]">
+<span class="material-symbols-outlined text-[22px]">rocket_launch</span>
+<span>Get Bespoke Proposal</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- LIVE EXPEDITIONS TICKER / URGENCY BANNER -->
+<section class="w-full bg-surface-container-high py-3 overflow-hidden">
+<div class="max-w-[1320px] mx-auto px-margin lg:px-gutter-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm flex-shrink-0">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary-container font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">sensors</span>
+          Live Departures Ticker
+        </span>
+</div>
+<div class="flex items-center gap-space-lg overflow-x-auto w-full md:w-auto py-1 text-on-surface">
+<div class="flex items-center gap-2 flex-shrink-0">
+<span class="font-label-sm text-label-sm bg-tertiary-container/15 text-tertiary-container px-2 py-0.5 rounded font-bold">Only 2 seats left!</span>
+<span class="font-label-md text-label-md font-semibold">Riviera Escape (July 12)</span>
+<span class="font-label-md text-label-md text-secondary">from €380 / pp</span>
+</div>
+<div class="h-4 w-px bg-outline-variant hidden sm:block"></div>
+<div class="flex items-center gap-2 flex-shrink-0">
+<span class="font-label-sm text-label-sm bg-tertiary-container/15 text-tertiary-container px-2 py-0.5 rounded font-bold">4 seats remaining</span>
+<span class="font-label-md text-label-md font-semibold">Alps &amp; Valbona Pass (July 18)</span>
+<span class="font-label-md text-label-md text-secondary">from €320 / pp</span>
+</div>
+<div class="h-4 w-px bg-outline-variant hidden sm:block"></div>
+<div class="flex items-center gap-2 flex-shrink-0">
+<span class="font-label-sm text-label-sm bg-primary-container/15 text-primary-container px-2 py-0.5 rounded font-bold">Guaranteed Run</span>
+<span class="font-label-md text-label-md font-semibold">Ionian Catamaran Week (Aug 02)</span>
+<span class="font-label-md text-label-md text-secondary">from €890 / pp</span>
+</div>
+</div>
+<a class="hidden lg:flex items-center gap-1 text-primary-container font-label-md text-label-md font-bold hover:underline flex-shrink-0" href="#">
+        View All Departures
+        <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- HIGHLIGHTS SECTION: 4 CURATED TRAVEL PILLARS -->
+<section class="w-full max-w-[1320px] mx-auto px-margin lg:px-gutter-lg pt-space-2xl pb-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">The Alba Standard</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-1">Curated Travel Pillars</h2>
+<p class="font-body-lg text-body-lg text-secondary mt-2 max-w-xl">Every journey along the Riviera is thoughtfully supported by sovereign fleet logistics, luxury seaside quarters, and dedicated in-region hosts.</p>
+</div>
+<div class="flex items-center gap-2 text-secondary font-label-md text-label-md">
+<span>Tailored Mediterranean Hospitality</span>
+<span class="material-symbols-outlined text-[18px] text-primary-container">verified</span>
+</div>
+</div>
+<!-- 4 Bespoke Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+<!-- Card 1: Book a Vehicle -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-60 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Modern dark gray premium SUV vehicle parked gracefully on a scenic cliffside winding coastal highway above turquoise Mediterranean waters in the Albanian Riviera, crisp sunlight reflecting on polished car paint, scenic luxury road trip imagery." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAXhoPuZ_3Xdpulh5wCujOQEyTHjRrx7-DSUtbdgiTjVbF_hfoIrzzCF7ZxehSxiptY1qNKDmxhnmVczsu5osP__pXLs4pad4OwvJOaoSHIuLvovhtmRaIlTkfXduJ_z9QeHfelSs-EdX55g0FDOMJLZPvl2Z2v5OuiG1VmqiWpAcHlTudtZrI8-7AELOomKhrjY3w9sWub9qHLC48jKSb8xxoJbBoQtfyrF9AP7Vk')"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full">
+<span class="font-label-sm text-label-sm text-primary-container font-bold uppercase tracking-wider">Fleet Hub</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">Book a Vehicle</h3>
+<p class="font-body-md text-body-md text-secondary mt-2">Toyota Prado 4x4s, VW T-Roc crossovers, Mercedes sedans, or dedicated chauffeur transfers directly from Tirana Airport.</p>
+<div class="flex flex-wrap gap-1.5 mt-4">
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Unlimited Km</span>
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Full CDW 0-Deductible</span>
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Port Delivery</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary-container font-bold">From €45 / day</span>
+<a class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary-container group-hover:bg-primary-container group-hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 2: Group Holiday Packages -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-60 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="An intimate small group of travelers enjoying a sunset wine dinner overlooking the Mediterranean sea in Himare Albania, rustic stone terrace with olive trees, elegant relaxed summer dining atmosphere, candid joy and scenic vistas." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSpuOyzVGz71zufK69Bd_96cTtop7_fx01xwtj8Ec7w1BaCvnZ9wIdgtAegXR7KTDydR3i9EDNwzCHxNqW316AlwkAIqdtNRm0vsabmXcxzYGisWpcfiSQNhS2ppBd1GHyMyuIjgp4rURMI0OGNJUtui19vNLKTJlW4Q35n4pO7ozGZ3B2P_O6IpVo7yL5B1YlK3dgv54LFPxnC6jsAfnBZfMxuiELbpAI4YESQsQ')"></div>
+<div class="absolute top-3 left-3 bg-tertiary-container text-on-tertiary px-3 py-1 rounded-full shadow-sm">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">Max 12 Guests</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">Group Holiday Packages</h3>
+<p class="font-body-md text-body-md text-secondary mt-2">Intimate scheduled group departures. Carefully matched companions, certified local hosts, boutique seaside hotel bookings, and private transfers.</p>
+<div class="flex flex-wrap gap-1.5 mt-4">
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Live Seat Count</span>
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Boutique Stays</span>
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Tasting Menus</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary-container font-bold">From €320 / person</span>
+<a class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary-container group-hover:bg-primary-container group-hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 3: Custom Trips & Plan Your Trip -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-60 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Luxury Mediterranean cliff villa with infinity pool overlooking deep blue Ionian sea, sun loungers under white umbrellas, minimalist modern architecture made of local limestone, tranquil serene morning lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCcVC-QBBBZezmzfkikKT0RQU1W2HuMhfNTXyobDaSzvCKqqYnoP_4yCLdVXZzHAqO7h4bEPFdb09owIqk5tr_gJfZ7wFGfwAQT5W72uXRA2Ul28os-iUwXftTwDpzQ3sJJRqJFFTGNbjvvg4uQprLbrBJzxdlr5MAt_fDfF4iJ-yUHJuCoPWrsEldxazkGqtVKRpYqLaxYPtzrF_s-bBsQMJRXYzOEcjRFV62Ks8g')"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full">
+<span class="font-label-sm text-label-sm text-primary-container font-bold uppercase tracking-wider">Tailor-Made</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">Custom Trip Planner</h3>
+<p class="font-body-md text-body-md text-secondary mt-2">Bespoke independent journeys crafted around your exact rhythm. Private villas, helicopter hops, wine cellars, and personal 24/7 concierge support.</p>
+<div class="flex flex-wrap gap-1.5 mt-4">
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Dedicated Specialist</span>
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Private Villas</span>
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">24h Delivery</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary-container font-bold">100% Customized</span>
+<a class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary-container group-hover:bg-primary-container group-hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 4: Coastal & Marine Charters -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-60 w-full overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Private luxury motor yacht anchoring in Gjipe Beach canyon bay Albania, dramatic red rock coastal canyon leading to transparent emerald sea waters, drone shot with rich turquoise reflections and sunlit wake." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBgqUrrPt5u8eFOnXiVtLo9m7mt139X5TEbAMRw5fUO6slb2SM3hEZjtu6YnvPaCxcWGBIrChieV3AWXa6DYBngFnUaGDvmCCz0cPqbNLc0oj7hzLOZJYj-xzplvxBgbP-IC_EeqXrvyuvHB99kICaH5AQfivTTcsoD6p6tMl-KaKteNMlrNp8djtKkvu3uhGb46ptPkX-4Ps2TiC70vnfKuBkloEccrk3jb97yxXw')"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full">
+<span class="font-label-sm text-label-sm text-primary-container font-bold uppercase tracking-wider">Private Skipper</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">Coastal &amp; Marine Charters</h3>
+<p class="font-body-md text-body-md text-secondary mt-2">Skippered catamaran excursions, private speedboats to inaccessible hidden coves like Gjipe and Grama Bay, and sunset champagne cruises.</p>
+<div class="flex flex-wrap gap-1.5 mt-4">
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Fuel Included</span>
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Seabob &amp; SUPs</span>
+<span class="font-label-sm text-[11px] bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">Secluded Coves</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary-container font-bold">From €550 / day</span>
+<a class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-primary-container group-hover:bg-primary-container group-hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FEATURED GROUP HOLIDAY PACKAGES SHOWCASE WITH LIVE COUNTERS -->
+<section class="w-full bg-surface-container-low py-space-2xl">
+<div class="max-w-[1320px] mx-auto px-margin lg:px-gutter-lg">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between mb-space-xl">
+<div>
+<div class="inline-flex items-center gap-1.5 text-tertiary-container font-label-sm text-label-sm uppercase tracking-widest font-bold mb-1">
+<span class="material-symbols-outlined text-[16px]">hourglass_top</span>
+            Guaranteed Small Group Departures
+          </div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface font-semibold tracking-tight">Featured Group Holiday Packages</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mt-2">Shared camaraderie without the crowds. Group limits capped at 12 travelers with sovereign transport and private villa accommodations.</p>
+</div>
+<div class="mt-4 lg:mt-0">
+<a class="inline-flex items-center gap-2 bg-surface-container-lowest hover:bg-surface text-primary-container font-label-lg text-label-lg px-6 py-3 rounded-full shadow-sm hover:shadow transition-all" href="#">
+<span>View All Group Holiday Packages</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Packages Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg">
+<!-- Package 1 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-64 w-full">
+<div class="w-full h-full bg-cover bg-center" data-alt="Dhermi old village stone houses overlooking deep blue Ionian sea, olive groves on terraced hills, picturesque Mediterranean village scenery with warm sun and bougainvillea flowers." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCWD07BQ7Y6ulGzPcENoMeIu1IkVfshCOU2UaaOR36YDRSusuwT4p174sPccPGNeMUWnrqD3XDN9yTeB4NSh0RC2BjULvfEJ9T7O3CjcRJqDenzFYlKp4-NCK3cG25qqBJzhH60iwZmO4yRU1qRk6v1EnW-M9XAtkkMnD5LOuS6qqusxVQ7P58lOz1UKPJRrPJEigzkIiv0Xg7SyKJ-Wh4J81ZWo1aF9wj9yTZf8iI')"></div>
+<div class="absolute top-3 left-3 bg-tertiary-container text-on-tertiary px-3 py-1 rounded-full shadow-sm">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                Only 2 seats left!
+              </span>
+</div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-md text-on-surface">
+<span class="font-label-sm text-label-sm font-bold">7 Days / 6 Nights</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm mb-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-primary-container">location_on</span> Vlorë • Dhërmi • Sarandë</span>
+<span class="flex items-center gap-1 text-primary-container font-bold"><span class="material-symbols-outlined text-[15px]">star</span> 4.96</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Riviera Escape &amp; Secret Bays</h3>
+<p class="font-body-md text-body-md text-secondary mt-2 line-clamp-2">Speedboat explorations of hidden sea caves, UNESCO Gjirokastër historic bazaar, and private seafood dinners over the water.</p>
+<!-- Seat status bar -->
+<div class="mt-4 bg-surface-container rounded-full p-1 flex items-center gap-2">
+<div class="w-full bg-surface-container-highest rounded-full h-2 overflow-hidden flex">
+<div class="bg-tertiary h-full rounded-full" style="width: 83%"></div>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface font-bold whitespace-nowrap pr-2">10/12 Booked</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<div>
+<span class="font-body-sm text-body-sm text-secondary">All-inclusive from</span>
+<p class="font-headline-sm text-headline-sm text-primary font-bold leading-none mt-0.5">€380 <span class="font-body-sm text-body-sm text-secondary font-normal">/ person</span></p>
+</div>
+<button class="bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md px-4 py-2.5 rounded-full transition-all">
+                Reserve Seat
+              </button>
+</div>
+</div>
+</div>
+<!-- Package 2 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-64 w-full">
+<div class="w-full h-full bg-cover bg-center" data-alt="Majestic Albanian Alps Valbona Valley jagged limestone mountain peaks, dramatic alpine meadow with emerald river flowing through pine forest under clear blue sky, majestic hiking destination." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAm-vlrIxW45nl5cr3J_SS9pZS8IY1NcTJMXarVKSErL7GgllA51aDjD6bn0GivcLpfS7sWyqXiTxHMvBK1kmwAW3XzBriClpp3p5skkrDC0yEiPArA8Oq9yqPDAA1obD7N-tDgYUIVjuobW580vVceos0N_tP2u--_WkKQlVPiYTfCV_y7PrKiEe0As0t8ev7xwUHIZOqxuoMJJNu4Vy8f-NfHA2J6QkNlrpOEc-M')"></div>
+<div class="absolute top-3 left-3 bg-tertiary-container text-on-tertiary px-3 py-1 rounded-full shadow-sm">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                4 seats left
+              </span>
+</div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-md text-on-surface">
+<span class="font-label-sm text-label-sm font-bold">5 Days / 4 Nights</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm mb-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-primary-container">location_on</span> Shkodër • Theth • Valbona</span>
+<span class="flex items-center gap-1 text-primary-container font-bold"><span class="material-symbols-outlined text-[15px]">star</span> 4.98</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Alps &amp; Valbona Pass Trek</h3>
+<p class="font-body-md text-body-md text-secondary mt-2 line-clamp-2">Lake Koman ferry crossing, traditional alpine stone guesthouses, guided high mountain pass traversal with pack-horses.</p>
+<!-- Seat status bar -->
+<div class="mt-4 bg-surface-container rounded-full p-1 flex items-center gap-2">
+<div class="w-full bg-surface-container-highest rounded-full h-2 overflow-hidden flex">
+<div class="bg-primary-container h-full rounded-full" style="width: 66%"></div>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface font-bold whitespace-nowrap pr-2">8/12 Booked</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<div>
+<span class="font-body-sm text-body-sm text-secondary">All-inclusive from</span>
+<p class="font-headline-sm text-headline-sm text-primary font-bold leading-none mt-0.5">€320 <span class="font-body-sm text-body-sm text-secondary font-normal">/ person</span></p>
+</div>
+<button class="bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md px-4 py-2.5 rounded-full transition-all">
+                Reserve Seat
+              </button>
+</div>
+</div>
+</div>
+<!-- Package 3 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-64 w-full">
+<div class="w-full h-full bg-cover bg-center" data-alt="Ancient Berat fortress hillside with white Ottoman stone houses with wooden windows, UNESCO world heritage city in Albania during golden hour, vineyard landscape in the valley." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCm6tZsSghyc7GKtalblYcHB3K9ApzWGHOm0h3O4XQH0IJHWwf-8fKg3bPHeVGmkWYHblr9WIDPyhjMs84ajabqtiDSrR4RAbJkRRbPdksUV8qgA3_MlmK4kVI-rYWxO06f32Mf1HuFNlcp4g_R8rtgHqZXcEAdQXJ8w4om1UrVycH14uUYjSKIzA7Gkih8dmxzAaPPXkTc-YNIA8U8AnAIJVQPt3y7ZMADA9R1BGE')"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full shadow-sm">
+<span class="font-label-sm text-label-sm text-primary-container font-bold uppercase tracking-wider">Departing Aug 05</span>
+</div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-md text-on-surface">
+<span class="font-label-sm text-label-sm font-bold">6 Days / 5 Nights</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between">
+<div>
+<div class="flex items-center justify-between text-secondary font-label-sm text-label-sm mb-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-primary-container">location_on</span> Berat • Apollonia • Çobo Winery</span>
+<span class="flex items-center gap-1 text-primary-container font-bold"><span class="material-symbols-outlined text-[15px]">star</span> 4.92</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Heritage, Cellars &amp; Olive Groves</h3>
+<p class="font-body-md text-body-md text-secondary mt-2 line-clamp-2">Exclusive barrel tastings of Shesh i Bardhë wine, private archeological walks, and heritage boutique manor stays.</p>
+<!-- Seat status bar -->
+<div class="mt-4 bg-surface-container rounded-full p-1 flex items-center gap-2">
+<div class="w-full bg-surface-container-highest rounded-full h-2 overflow-hidden flex">
+<div class="bg-primary-container h-full rounded-full" style="width: 50%"></div>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface font-bold whitespace-nowrap pr-2">6/12 Booked</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-sm flex items-center justify-between">
+<div>
+<span class="font-body-sm text-body-sm text-secondary">All-inclusive from</span>
+<p class="font-headline-sm text-headline-sm text-primary font-bold leading-none mt-0.5">€410 <span class="font-body-sm text-body-sm text-secondary font-normal">/ person</span></p>
+</div>
+<button class="bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md px-4 py-2.5 rounded-full transition-all">
+                Reserve Seat
+              </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- "PLAN YOUR TRIP" INTERACTIVE SECTION / BESPOKE ITINERARY BANNER -->
+<section class="w-full max-w-[1320px] mx-auto px-margin lg:px-gutter-lg py-space-2xl">
+<div class="relative bg-primary text-on-primary rounded-3xl p-space-xl lg:p-space-2xl overflow-hidden shadow-2xl">
+<!-- Decorative Mediterranean ambient gradient glow -->
+<div class="absolute -right-20 -bottom-20 w-96 h-96 rounded-full bg-primary-container/60 blur-3xl pointer-events-none"></div>
+<div class="absolute -left-20 -top-20 w-80 h-80 rounded-full bg-tertiary-container/30 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+<!-- Left Content -->
+<div class="lg:col-span-7 flex flex-col">
+<div class="inline-flex items-center gap-2 bg-surface-container-lowest/15 backdrop-blur-md px-3.5 py-1 rounded-full text-primary-fixed w-fit mb-space-sm">
+<span class="material-symbols-outlined text-[16px]">design_services</span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-widest">Bespoke Concierge</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-surface-bright font-semibold tracking-tight leading-tight">
+            Craft Your Bespoke <br class="hidden sm:inline"/>
+            Mediterranean Itinerary
+          </h2>
+<p class="font-body-lg text-body-lg text-surface-container-low max-w-xl mt-space-sm font-light">
+            Skip prefabricated packages. Build an itinerary strictly calibrated to your dates, preferences, and pace. Complete our 2-minute questionnaire and receive a complete private route dossier within 24 hours.
+          </p>
+<!-- Quick 3-Step Teaser -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md mt-space-xl pt-space-md">
+<div class="flex flex-col bg-surface-container-lowest/10 p-4 rounded-xl backdrop-blur-sm">
+<span class="font-headline-sm text-headline-sm text-primary-fixed font-bold">01</span>
+<p class="font-label-lg text-label-lg text-surface-bright font-semibold mt-1">Choose Locations</p>
+<p class="font-body-sm text-body-sm text-surface-container-high mt-1">Riviera coves, Northern Alps, or historic vineyards.</p>
+</div>
+<div class="flex flex-col bg-surface-container-lowest/10 p-4 rounded-xl backdrop-blur-sm">
+<span class="font-headline-sm text-headline-sm text-primary-fixed font-bold">02</span>
+<p class="font-label-lg text-label-lg text-surface-bright font-semibold mt-1">Select Fleet &amp; Stay</p>
+<p class="font-body-sm text-body-sm text-surface-container-high mt-1">Self-drive luxury 4WD or dedicated private chauffeur.</p>
+</div>
+<div class="flex flex-col bg-surface-container-lowest/10 p-4 rounded-xl backdrop-blur-sm">
+<span class="font-headline-sm text-headline-sm text-primary-fixed font-bold">03</span>
+<p class="font-label-lg text-label-lg text-surface-bright font-semibold mt-1">Dossier in 24h</p>
+<p class="font-body-sm text-body-sm text-surface-container-high mt-1">Detailed daily map, verified vouchers &amp; direct WhatsApp desk.</p>
+</div>
+</div>
+<div class="mt-space-xl flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md">
+<a class="inline-flex items-center justify-center gap-space-xs bg-surface-container-lowest text-primary font-label-lg text-label-lg px-space-xl py-3.5 rounded-full shadow-lg hover:bg-surface-bright hover:scale-[1.02] transition-all" href="#">
+<span class="material-symbols-outlined text-[20px] text-primary-container">rocket_launch</span>
+              Launch Trip Planner
+            </a>
+<div class="flex items-center gap-2 text-surface-container-low px-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed-dim">verified</span>
+<span class="font-label-sm text-label-sm">No commitment required • Tailored free estimate</span>
+</div>
+</div>
+</div>
+<!-- Right Visual Showcase / Interactive Preview -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg text-on-surface shadow-xl">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-container/10 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">auto_stories</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold">Sample Concierge Dossier</h4>
+<p class="font-body-sm text-body-sm text-secondary">Generated for Guest Dr. Miller (Munich)</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-2 py-0.5 rounded font-bold">Confidential</span>
+</div>
+<!-- Mini Itinerary Preview Stack -->
+<div class="flex flex-col gap-2.5 mt-space-md">
+<div class="flex items-start gap-3 bg-surface-container-low p-2.5 rounded-xl">
+<span class="font-label-md text-label-md font-bold text-primary-container bg-surface-container-lowest px-2 py-1 rounded">Day 1-3</span>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">Private Villa in Palasë • Toyota Prado</p>
+<p class="font-body-sm text-body-sm text-secondary">VIP tarmac transfer at TIA, sunset seafood dinner on cliff.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-low p-2.5 rounded-xl">
+<span class="font-label-md text-label-md font-bold text-primary-container bg-surface-container-lowest px-2 py-1 rounded">Day 4</span>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">Private Lagoon Catamaran Charter</p>
+<p class="font-body-sm text-body-sm text-secondary">Skipper Marko to secluded Pirate Cave &amp; Grama Bay.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-low p-2.5 rounded-xl">
+<span class="font-label-md text-label-md font-bold text-primary-container bg-surface-container-lowest px-2 py-1 rounded">Day 5-7</span>
+<div class="flex-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">Boutique Castle Stay in Gjirokastër</p>
+<p class="font-body-sm text-body-sm text-secondary">Historic master suite with curated wine cellar tasting.</p>
+</div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between text-secondary">
+<span class="font-body-sm text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary-container">support_agent</span>
+                Includes 24/7 dedicated liaison
+              </span>
+<span class="font-label-sm text-label-sm font-bold text-primary-container">100% Guaranteed</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SOCIAL PROOF & REVIEWS GRID -->
+<section class="w-full max-w-[1320px] mx-auto px-margin lg:px-gutter-lg pb-space-2xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Guest Experiences</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight mt-1">Trusted Across the Mediterranean</h2>
+<p class="font-body-lg text-body-lg text-secondary mt-1">Read authentic accounts from discerning travelers exploring Albania with our fleet and guides.</p>
+</div>
+<!-- Rating summary card -->
+<div class="flex items-center gap-3 bg-surface-container-lowest px-5 py-3 rounded-2xl shadow-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-1 text-tertiary-container">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-md text-label-md text-secondary mt-0.5">Based on 1,420+ voyages</span>
+</div>
+<div class="h-8 w-px bg-outline-variant"></div>
+<span class="font-headline-md text-headline-md text-on-surface font-bold">4.9 / 5</span>
+</div>
+</div>
+<!-- Review Cards Mosaic -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">May 2025</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed italic">
+            “We booked the Toyota Prado for our 9-day coastal road trip. The car was spotless, handed over directly outside Tirana arrivals with zero queues. Their WhatsApp concierge even arranged last-minute port berthing in Sarandë.”
+          </p>
+</div>
+<div class="flex items-center gap-3 mt-space-lg pt-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center font-bold text-primary-container">
+            MK
+          </div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Markus &amp; Kathrin Klein</h4>
+<p class="font-body-sm text-body-sm text-secondary">Zurich, Switzerland • Vehicle Rental</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">June 2025</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed italic">
+            “Joined the small group Riviera Escape as a solo traveler. We were only 10 people in total, which felt more like traveling with longtime friends than a tour. The catamaran day in Gjipe was unforgettable.”
+          </p>
+</div>
+<div class="flex items-center gap-3 mt-space-lg pt-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center font-bold text-primary-container">
+            EL
+          </div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Elena Lindqvist</h4>
+<p class="font-body-sm text-body-sm text-secondary">Stockholm, Sweden • Group Holiday Package</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">April 2025</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed italic">
+            “The Custom Trip Planner delivered our comprehensive 12-day route within 18 hours. Boutique hotels, verified wine cellars, and a private speed boat to cave ruins. Truly high-end Mediterranean hospitality.”
+          </p>
+</div>
+<div class="flex items-center gap-3 mt-space-lg pt-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center font-bold text-primary-container">
+            JS
+          </div>
+<div>
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">Julian &amp; Sarah Thorne</h4>
+<p class="font-body-sm text-body-sm text-secondary">London, UK • Custom Itinerary</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TRUST & VALUE PROPOSITIONS BAR -->
+<section class="w-full bg-surface-container-high py-space-xl">
+<div class="max-w-[1320px] mx-auto px-margin lg:px-gutter-lg">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary-container shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Fully Insured Fleet</h4>
+<p class="font-body-sm text-body-sm text-secondary">Zero-deductible CDW available</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary-container shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">headset_mic</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">24/7 Concierge</h4>
+<p class="font-body-sm text-body-sm text-secondary">Direct WhatsApp emergency desk</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary-container shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">loyalty</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">No Hidden Fees</h4>
+<p class="font-body-sm text-body-sm text-secondary">Transparent coastal pricing</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary-container shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">published_with_changes</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Flexible Guarantee</h4>
+<p class="font-body-sm text-body-sm text-secondary">Free cancellation up to 48 hours</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE JAVASCRIPT FOR SEARCH TABS -->
+<script>
+    function switchHeroTab(tabId) {
+      const tabs = ['vehicle', 'package', 'custom'];
+      tabs.forEach(id => {
+        const panel = document.getElementById('tab-panel-' + id);
+        const btn = document.getElementById('tab-btn-' + id);
+        
+        if (id === tabId) {
+          panel.classList.remove('hidden');
+          btn.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          btn.classList.remove('text-on-surface-variant');
+        } else {
+          panel.classList.add('hidden');
+          btn.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          btn.classList.add('text-on-surface-variant');
+        }
+      });
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface-variant mt-space-2xl"><div class="max-w-[1320px] mx-auto px-margin lg:px-gutter-lg pt-space-2xl pb-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg pb-space-2xl"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-primary-container"><span class="material-symbols-outlined text-[18px]">sailing</span></div><span class="font-headline-sm text-headline-sm text-primary-container font-semibold">ALBA JOURNEYS</span></div><p class="font-body-md text-body-md text-secondary leading-relaxed">Curating serene Mediterranean voyages, bespoke coastal villas, and private luxury charters along the unspoiled Albanian Riviera.</p><div class="flex items-center gap-space-sm text-primary-container"><div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-[18px]">shield</span></div><span class="font-label-md text-label-md font-semibold">Registered Albanian Riviera Operator</span></div></div><div class="flex flex-col gap-space-sm"><h4 class="font-headline-sm text-headline-sm text-on-surface font-medium mb-space-xs">Services</h4><ul class="flex flex-col gap-space-xs"><li class="font-body-md text-body-md text-secondary hover:text-on-surface transition-colors cursor-pointer">Vehicles &amp; Coastal Fleet</li><li class="font-body-md text-body-md text-secondary hover:text-on-surface transition-colors cursor-pointer">Group Holiday Packages &amp; Bundles</li><li class="font-body-md text-body-md text-secondary hover:text-on-surface transition-colors cursor-pointer">Custom Curated Itineraries</li><li class="font-body-md text-body-md text-secondary hover:text-on-surface transition-colors cursor-pointer">Private Chauffeur &amp; Transfers</li><li class="font-body-md text-body-md text-secondary hover:text-on-surface transition-colors cursor-pointer">Yacht Charters &amp; Island Hops</li></ul></div><div class="flex flex-col gap-space-sm"><h4 class="font-headline-sm text-headline-sm text-on-surface font-medium mb-space-xs">Concierge Lounges</h4><div class="flex flex-col gap-space-sm"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[20px] text-primary-container mt-0.5">location_on</span><div><p class="font-label-lg text-label-lg text-on-surface font-semibold">Tirana Executive Lounge</p><p class="font-body-sm text-body-sm text-secondary">Rruga Murat Toptani, Luxury Pavilion</p></div></div><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[20px] text-primary-container mt-0.5">location_on</span><div><p class="font-label-lg text-label-lg text-on-surface font-semibold">Sarandë Marina Lounge</p><p class="font-body-sm text-body-sm text-secondary">Port Promenade, Quay 4</p></div></div><div class="flex items-center gap-space-xs mt-1"><span class="material-symbols-outlined text-[20px] text-primary-container">chat</span><p class="font-label-md text-label-md font-semibold text-primary-container">24/7 WhatsApp Concierge Desk</p></div></div></div><div class="flex flex-col gap-space-md"><h4 class="font-headline-sm text-headline-sm text-on-surface font-medium mb-space-xs">Guarantees</h4><div class="flex flex-col gap-space-sm"><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-[0_2px_4px_rgba(22,78,67,0.02)]"><span class="font-label-md text-label-md font-semibold text-primary-container flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">verified</span>All-Inclusive Transparent Luxury</span><p class="font-body-sm text-body-sm text-secondary mt-0.5">Zero unexpected port surcharges or hidden fuel fees.</p></div><div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-[0_2px_4px_rgba(22,78,67,0.02)]"><span class="font-label-md text-label-md font-semibold text-primary-container flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">lock</span>Secured Booking Guarantee</span><p class="font-body-sm text-body-sm text-secondary mt-0.5">Full escrow deposits and flexible cancellation windows.</p></div></div></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">© 2025 ALBA JOURNEYS. All rights reserved.</span></div><div class="flex items-center gap-space-md text-secondary"><span class="font-label-md text-label-md hover:text-on-surface transition-colors cursor-pointer">Privacy Policy</span><span class="font-label-md text-label-md hover:text-on-surface transition-colors cursor-pointer">Terms of Charter</span><span class="font-label-md text-label-md hover:text-on-surface transition-colors cursor-pointer">Cookie Preferences</span></div></div></div></footer></body></html>

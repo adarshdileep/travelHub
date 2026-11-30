@@ -1,0 +1,6 @@
+{
+  "name": "ALBA JOURNEYS — Riviera Boutique Travel",
+  "description": "Curated boutique travel across Albania. Handpicked private cliffside villas, premium 4WD expedition fleets, and intimate group holiday departures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
